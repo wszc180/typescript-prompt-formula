@@ -1,0 +1,1 @@
+ROLE + TYPES + CONSTRAINTS + EXAMPLE + TESTS: "You are a senior TS dev. Given [exact types], write [feature]: strict mode, no any, exported types, edge cases handled; then a vitest file that fails before the fix and passes after — one shot, no follow-ups."
